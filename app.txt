@@ -1,2 +1,1 @@
 we are using python application and version 1 - working on python version 1.11
-wrong settings
